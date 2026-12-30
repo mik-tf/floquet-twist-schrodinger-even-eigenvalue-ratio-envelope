@@ -1,0 +1,30 @@
+{
+  "title": "Sharp Even-Index Eigenvalue Ratio Envelope for Floquet-Twisted One-Dimensional Schrödinger Operators with Nonnegative Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/floquet-twist-schrodinger-even-eigenvalue-ratio-envelope",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For one-dimensional Floquet-twisted Schrodinger operators -d^2/dx^2 + V on a circle of length L &gt; 0 with quasi-periodic boundary conditions u(L) = e^(i theta) u(0), u'(L) = e^(i theta) u'(0), twist theta in (0, pi), and any nonnegative bounded periodic potential V &gt;= 0 (with no symmetry assumption), we prove that for every even integer n &gt;= 2, sup_{V &gt;= 0} lambda_n(V; theta) / lambda_1(V; theta) = max(n^2, ((n*pi - theta)/theta)^2), with exact critical crossover at b_n = n*pi/(n+1). For theta &lt;= b_n, the bound is attained if and only if V = 0 almost everywhere; for theta &gt; b_n, the bound n^2 is strict for every bounded V &gt;= 0 and is approached asymptotically by shrinking localized barriers. The proof combines an (n+1)-fold rational covering where the SL(2, R) monodromy satisfies M^(n+1) = I, integer sine domination in a scalar Prufer subsolution comparison, Wronskian branch monotonicity above b_n, and a 1/L-Lipschitz gauge estimate paired with ground-state phase rescaling below b_n. We also prove that the envelope fails for all odd indices n &gt;= 3 already at V = 0. Core algebraic, trigonometric, matrix-cover, and real-analytic lemmas are formalized in Lean 4 on Mathlib v4.36.0 with zero sorry and standard axioms only.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Floquet theory",
+    "Sturm-Liouville operators",
+    "eigenvalue ratios",
+    "Prufer angle",
+    "quasi-periodic boundary conditions"
+  ],
+  "language": "eng"
+}

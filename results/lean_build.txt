@@ -1,0 +1,9 @@
+Build completed successfully (18254 jobs).
+'FloquetTwist.sin_abs_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.sin_abs_mul_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.prufer_subsolution_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.sl2_cover_identity_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.sl2_cover_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.twist_envelope_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FloquetTwist.odd_index_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEANCHECKER_OK

@@ -1,0 +1,38 @@
+=================================================================
+FLOQUET TWIST EVEN-INDEX RATIO ENVELOPE: NUMERICAL VERIFICATION
+=================================================================
+
+[1] 50-digit mpmath SL(2, R) cover identity M^(n+1) = I (even n)
+  n= 2: b_n=2.09439510, ||M^3 - I||_max = 1.354e-50  OK
+  n= 4: b_n=2.51327412, ||M^5 - I||_max = 5.925e-50  OK
+  n= 6: b_n=2.69279370, ||M^7 - I||_max = 1.975e-49  OK
+  n= 8: b_n=2.79252680, ||M^9 - I||_max = 7.484e-50  OK
+  n=10: b_n=2.85599332, ||M^11 - I||_max = 2.779e-49  OK
+
+[2] Sharp envelope check across even n in {2, 4, 6, 8} and 8 asymmetric/step V >= 0
+  L=2.0, n=2: max observed (ratio/envelope) across 11 potentials x 6 twists = 1.000000 <= 1.0  OK
+  L=2.0, n=4: max observed (ratio/envelope) across 11 potentials x 6 twists = 1.000000 <= 1.0  OK
+  L=2.0, n=6: max observed (ratio/envelope) across 11 potentials x 6 twists = 1.000000 <= 1.0  OK
+  L=2.0, n=8: max observed (ratio/envelope) across 11 potentials x 6 twists = 1.000000 <= 1.0  OK
+  V=0 saturation max relative error across L in {2.0, 3.5}, n in {2..8}: 3.947e-16  OK
+
+[3] Rational cover monodromy & Prufer comparison at theta = b_n (L = 2.0)
+  n=2: ||M(lam1)^3-I||<1e-9, phi_k1(NL)/pi=2.000000 (=2), phi_kn(NL)/pi=4.000000 (=4), phi_{nk1}(NL)/pi=7.359734 > 4, k_n/k_1=1.341369 < 2  OK
+  n=4: ||M(lam1)^5-I||<1e-9, phi_k1(NL)/pi=4.000000 (=4), phi_kn(NL)/pi=16.000000 (=16), phi_{nk1}(NL)/pi=27.802606 > 16, k_n/k_1=2.410825 < 4  OK
+  n=6: ||M(lam1)^7-I||<1e-9, phi_k1(NL)/pi=6.000000 (=6), phi_kn(NL)/pi=36.000000 (=36), phi_{nk1}(NL)/pi=60.110743 > 36, k_n/k_1=3.658810 < 6  OK
+
+[4] Twist monotonicity, 1/L-Lipschitz bound, and phase-rescaling k_1(t)/t check
+  n=2: dk1/dt>0, dkn/dt<0, d(k1/t)/dt<=0, max(|kn(t)-kn(bn)| - |t-bn|/L) = -5.555e-03 <= 0  OK
+  n=4: dk1/dt>0, dkn/dt<0, d(k1/t)/dt<=0, max(|kn(t)-kn(bn)| - |t-bn|/L) = -4.917e-04 <= 0  OK
+
+[5] Shrinking C^1 cubic-Hermite barrier convergence toward n^2 for theta > b_n
+  n=2, theta=2.6180: barrier sequence -> 3.998971 (ratio/n^2 = 0.9997, target n^2 = 4)  OK
+  n=4, theta=2.8274: barrier sequence -> 15.994841 (ratio/n^2 = 0.9997, target n^2 = 16)  OK
+  n=6, theta=2.9172: barrier sequence -> 35.985684 (ratio/n^2 = 0.9996, target n^2 = 36)  OK
+
+[6] Theorem 2 odd-index failure at V = 0 (and theta = pi/2 check)
+  odd n=3: free ratio ((n-1)pi+th)^2/th^2 > n^2 on (0, pi), > candidate on (pi/2, pi), and V_trig at pi/2 gives 4.5739 < 25  OK
+  odd n=5: free ratio ((n-1)pi+th)^2/th^2 > n^2 on (0, pi), > candidate on (pi/2, pi), and V_trig at pi/2 gives 12.7691 < 81  OK
+  odd n=7: free ratio ((n-1)pi+th)^2/th^2 > n^2 on (0, pi), > candidate on (pi/2, pi), and V_trig at pi/2 gives 25.6565 < 169  OK
+
+ALL CHECKS PASSED

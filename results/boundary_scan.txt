@@ -1,0 +1,36 @@
+=== ADVERSARIAL BOUNDARY-HYPOTHESIS SCAN ===
+
+[B1] Dropping V >= 0 breaks Theorem 1 (negative-well counterexample)
+  V_neg on [0, 2] at theta=1.9944: lam_2/lam_1 = 43.567674 > envelope 4.624313 (VIOLATION CONFIRMED)
+
+[B2] Dropping even-parity of n breaks Theorem 1 (odd n = 3, 5 at V = 0)
+  n=3, theta=1.70: free ratio=22.052335 > candidate_env=20.647818 (VIOLATION CONFIRMED)
+  n=3, theta=2.50: free ratio=12.343095 > candidate_env=9.000000 (VIOLATION CONFIRMED)
+  n=3, theta=2.95: free ratio=9.796232 > candidate_env=9.000000 (VIOLATION CONFIRMED)
+  n=5, theta=1.70: free ratio=70.425374 > candidate_env=67.897244 (VIOLATION CONFIRMED)
+  n=5, theta=2.50: free ratio=36.319284 > candidate_env=27.912047 (VIOLATION CONFIRMED)
+  n=5, theta=2.95: free ratio=27.665356 > candidate_env=25.000000 (VIOLATION CONFIRMED)
+
+[B3] Critical crossover neighborhood theta = b_n +- 1e-4
+  n=2, theta=b_2-1e-04: env=4.000573, free=4.000573, asym_pos=2.496155  OK
+  n=2, theta=b_2+0e+00: env=4.000000, free=4.000000, asym_pos=2.495980  OK
+  n=2, theta=b_2+1e-04: env=4.000000, free=3.999427, asym_pos=2.495806  OK
+  n=4, theta=b_4-1e-04: env=16.001592, free=16.001592, asym_pos=9.561701  OK
+  n=4, theta=b_4+0e+00: env=16.000000, free=16.000000, asym_pos=9.561203  OK
+  n=4, theta=b_4+1e-04: env=16.000000, free=15.998409, asym_pos=9.560706  OK
+  n=6, theta=b_6-1e-04: env=36.003120, free=36.003120, asym_pos=22.491341  OK
+  n=6, theta=b_6+0e+00: env=36.000000, free=36.000000, asym_pos=22.490422  OK
+  n=6, theta=b_6+1e-04: env=36.000000, free=35.996881, asym_pos=22.489503  OK
+
+[B4] Endpoint regimes theta -> 0+ and theta -> pi- (n = 2, 4)
+  n=2: theta->0+ matches (n*pi/theta)^2; theta->pi- bounded strictly below n^2=4  OK
+  n=4: theta->0+ matches (n*pi/theta)^2; theta->pi- bounded strictly below n^2=16  OK
+
+[B5] Circle length scale invariance L in {0.5, 1.0, 2.0, pi, 5.0}
+  L=0.5000: lam_2/lam_1 = 5.465341 (scale-invariant)  OK
+  L=1.0000: lam_2/lam_1 = 5.465341 (scale-invariant)  OK
+  L=2.0000: lam_2/lam_1 = 5.465341 (scale-invariant)  OK
+  L=3.1416: lam_2/lam_1 = 5.465341 (scale-invariant)  OK
+  L=5.0000: lam_2/lam_1 = 5.465341 (scale-invariant)  OK
+
+BOUNDARY SCAN PASS

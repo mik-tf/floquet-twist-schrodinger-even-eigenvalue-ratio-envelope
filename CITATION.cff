@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Even-Index Eigenvalue Ratio Envelope for Floquet-Twisted One-Dimensional Schrödinger Operators with Nonnegative Potentials"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/floquet-twist-schrodinger-even-eigenvalue-ratio-envelope"
+license: CC-BY-4.0
+keywords:
+  - Floquet theory
+  - Sturm-Liouville operators
+  - eigenvalue ratios
+  - Prufer angle
+  - quasi-periodic boundary conditions
