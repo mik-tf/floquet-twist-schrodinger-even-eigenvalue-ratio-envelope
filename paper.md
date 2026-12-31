@@ -2,7 +2,7 @@
 title: "Sharp Even-Index Eigenvalue Ratio Envelope for Floquet-Twisted One-Dimensional Schrödinger Operators with Nonnegative Potentials"
 description: "For one-dimensional Floquet-twisted Schrödinger operators with nonnegative bounded periodic potentials and no symmetry assumptions, we prove the sharp upper bound max(n^2, ((n*pi - theta)/theta)^2) for every even index n >= 2 and twist theta in (0, pi), with exact crossover at n*pi/(n+1) and failure for all odd indices."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -31,7 +31,7 @@ exhibiting an exact regime crossover at $b_n = n\pi / (n + 1)$. For $\theta \in 
 
 **MSC 2020.** 34L15 (primary); 34B08, 47E05, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822372](https://doi.org/10.5281/zenodo.25822372). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -389,7 +389,7 @@ Theorem \ref{thm:main} settles the sharp upper envelope $\sup_{V \ge 0} \lambda_
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/floquet-twist-schrodinger-even-eigenvalue-ratio-envelope; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/floquet-twist-schrodinger-even-eigenvalue-ratio-envelope (DOI: 10.5281/zenodo.25822372).
 
 The Lean 4 formalization (`lean/FloquetTwist.lean`, `lean/FloquetTwist/Core.lean`, `lean/AxiomsCheck.lean`, and `lean/Challenge.lean`), the Python verification suite (`code/verify.py`, `code/boundary_scan.py`, and `code/run_all.py`), the figure generators (`figures/make_figures.py` and `intro/figures/make_figures.py`), and the archived outputs (`results/verify.txt`, `results/boundary_scan.txt`, `results/lean_build.txt`, and `results/SHA256SUMS`) accompany this manuscript.
 

@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822372](https://doi.org/10.5281/zenodo.25822372))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822372.svg)](https://doi.org/10.5281/zenodo.25822372)
 
 Consider the one-dimensional Floquet-twisted Schrödinger operator $-d^2/dx^2 + V$ on a circle of length $L > 0$, subject to quasi-periodic boundary conditions $u(L) = e^{i\theta} u(0)$ and $u'(L) = e^{i\theta} u'(0)$ with twist $\theta \in (0, \pi)$ and any real nonnegative bounded periodic potential $V \ge 0$ (with no symmetry assumption). This paper proves the sharp eigenvalue ratio envelope for every even index $n \ge 2$, identifies its exact crossover at $b_n = n\pi/(n+1)$, and proves that the bound fails for every odd index $n \ge 3$.
 
@@ -39,7 +41,7 @@ The Lean 4 project (`lean/`) builds cleanly (`lake build`, exit 0) with zero `so
 
 ## Cite as
 
-Michaël Perreault, *Sharp Even-Index Eigenvalue Ratio Envelope for Floquet-Twisted One-Dimensional Schrödinger Operators with Nonnegative Potentials*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Even-Index Eigenvalue Ratio Envelope for Floquet-Twisted One-Dimensional Schrödinger Operators with Nonnegative Potentials*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
